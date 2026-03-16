@@ -1,0 +1,21 @@
+body {
+  background-color: rgb(239, 31, 31);
+}
+form {
+  display: flex;
+  justify-content: center;
+}
+.name {
+  margin-right: 10px;
+}
+.year {
+  margin-right: 10px;
+}
+.movie-list {
+  background-color: rgb(250, 127, 127);
+}
+.movie-item {
+  margin-left: 50%;
+  margin-top: 5px;
+  font-size: 20px;
+}
